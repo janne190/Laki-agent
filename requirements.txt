@@ -1,0 +1,17 @@
+# Laki-agentti — Python-riippuvuudet
+# Asenna komennolla: pip install -r requirements.txt
+
+# MCP-palvelin (Model Context Protocol)
+mcp[cli]
+
+# Vektoritietokanta
+chromadb
+
+# HTTP-kyselyt (Finlex API, web scraping)
+requests
+
+# HTML-jäsennys (web scraping)
+beautifulsoup4
+
+# Upotusmallit (embeddings)
+sentence-transformers
