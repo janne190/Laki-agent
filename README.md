@@ -2,9 +2,8 @@
 
 > **Agentic RAG** -järjestelmä Suomen verolainsäädännön ja oikeuskäytännön tekoälyavusteiseen tulkintaan.  
 > Toimii Claude Desktopin MCP-palvelimena.
-
 ---
-
+[![Laki-agentti Demo](https://img.youtube.com/vi/8kHcg-269OA/maxresdefault.jpg)](https://www.youtube.com/watch?v=8kHcg-269OA)
 ## Sisällysluettelo
 
 - [Ominaisuudet](#ominaisuudet)
@@ -99,7 +98,7 @@ laki-agentti/
 ### 1. Kloonaa repositorio
 
 ```powershell
-git clone https://github.com/KÄYTTÄJÄTUNNUS/laki-agentti.git
+git clone https://github.com/janne190/laki-agentti.git
 cd laki-agentti
 ```
 
